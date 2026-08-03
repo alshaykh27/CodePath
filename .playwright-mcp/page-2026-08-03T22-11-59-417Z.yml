@@ -1,0 +1,176 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - navigation [ref=f1e5]:
+      - link "CodePath الرئيسية" [ref=f1e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e12]: CodePath
+      - generic [ref=f1e23]:
+        - button "التبديل إلى اللغة الإنجليزية" [ref=f1e24]:
+          - generic [ref=f1e29]: EN
+        - button "التبديل إلى الوضع الفاتح" [ref=f1e30]
+        - button "فتح القائمة" [ref=f1e118]
+  - generic [ref=f1e120]:
+    - navigation "الرئيسية" [ref=f1e122]:
+      - link "الرئيسية" [ref=f1e123] [cursor=pointer]:
+        - /url: /
+      - link "المجالات" [ref=f1e126] [cursor=pointer]:
+        - /url: /fields
+      - generic [ref=f1e129]: تطوير الواجهات الأمامية
+    - generic [ref=f1e132]:
+      - generic [ref=f1e137]:
+        - heading "تطوير الواجهات الأمامية" [level=1] [ref=f1e138]
+        - paragraph [ref=f1e139]: من الأساسيات حتى احتراف React
+        - generic [ref=f1e140]:
+          - generic [ref=f1e141]: 12 مهارة
+          - generic [ref=f1e146]: 6-9 أشهر
+      - generic [ref=f1e154]:
+        - generic [ref=f1e155]: نسبة الإنجاز
+        - generic [ref=f1e156]: 0%
+    - paragraph [ref=f1e158]: مسار متكامل يبدأ بفهم كيف يعمل الويب، ثم أساسيات اللغات الثلاث، ويصعد تدريجياً إلى الأطر الحديثة وأدوات الإنتاج.
+    - generic [ref=f1e160]:
+      - generic [ref=f1e161]: اضغط على أي مهارة لعرض التفاصيل وتحديدها كمكتملة
+      - list [ref=f1e172]:
+        - listitem [ref=f1e173]:
+          - button "أساسيات الويب — غير مكتمل" [ref=f1e176]:
+            - generic [ref=f1e183]:
+              - generic [ref=f1e184]: أساسيات الويب
+              - generic [ref=f1e185]: مبتدئ
+        - listitem [ref=f1e190]:
+          - button "HTML5 — غير مكتمل" [ref=f1e193]:
+            - generic [ref=f1e200]:
+              - generic [ref=f1e201]: HTML5
+              - generic [ref=f1e202]: مبتدئ
+        - listitem [ref=f1e207]:
+          - button "CSS3 والتصميم — غير مكتمل" [ref=f1e210]:
+            - generic [ref=f1e217]:
+              - generic [ref=f1e218]: CSS3 والتصميم
+              - generic [ref=f1e219]: مبتدئ
+        - listitem [ref=f1e224]:
+          - button "أساسيات JavaScript — غير مكتمل" [ref=f1e227]:
+            - generic [ref=f1e234]:
+              - generic [ref=f1e235]: أساسيات JavaScript
+              - generic [ref=f1e236]: مبتدئ
+        - listitem [ref=f1e241]:
+          - button "التعامل مع DOM والأحداث — غير مكتمل" [ref=f1e244]:
+            - generic [ref=f1e251]:
+              - generic [ref=f1e252]: التعامل مع DOM والأحداث
+              - generic [ref=f1e253]: متوسط
+        - listitem [ref=f1e258]:
+          - button "JavaScript المتقدم والبرمجة غير المتزامنة — غير مكتمل" [ref=f1e261]:
+            - generic [ref=f1e268]:
+              - generic [ref=f1e269]: JavaScript المتقدم والبرمجة غير المتزامنة
+              - generic [ref=f1e270]: متوسط
+        - listitem [ref=f1e275]:
+          - button "React.js — غير مكتمل" [ref=f1e278]:
+            - generic [ref=f1e285]:
+              - generic [ref=f1e286]: React.js
+              - generic [ref=f1e287]: متوسط
+        - listitem [ref=f1e292]:
+          - button "أدوات البناء (Build Tools) — غير مكتمل" [ref=f1e295]:
+            - generic [ref=f1e302]:
+              - generic [ref=f1e303]: أدوات البناء (Build Tools)
+              - generic [ref=f1e304]: متقدم
+        - listitem [ref=f1e309]:
+          - button "النشر والاستضافة — غير مكتمل" [ref=f1e312]:
+            - generic [ref=f1e319]:
+              - generic [ref=f1e320]: النشر والاستضافة
+              - generic [ref=f1e321]: متقدم
+        - listitem [ref=f1e326]:
+          - button "الأداء والوصولية — غير مكتمل" [ref=f1e329]:
+            - generic [ref=f1e336]:
+              - generic [ref=f1e337]: الأداء والوصولية
+              - generic [ref=f1e338]: متقدم
+        - listitem [ref=f1e343]:
+          - button "اختبار الواجهات (Testing) — غير مكتمل" [ref=f1e346]:
+            - generic [ref=f1e353]:
+              - generic [ref=f1e354]: اختبار الواجهات (Testing)
+              - generic [ref=f1e355]: متقدم
+        - listitem [ref=f1e360]:
+          - button "Git و GitHub — غير مكتمل" [ref=f1e363]:
+            - generic [ref=f1e370]:
+              - generic [ref=f1e371]: Git و GitHub
+              - generic [ref=f1e372]: مبتدئ
+    - generic [ref=f1e378]:
+      - generic [ref=f1e382]:
+        - generic [ref=f1e383]: نسبة الإنجاز
+        - generic [ref=f1e384]: 0%
+      - button "إعادة تعيين التقدم" [ref=f1e385]
+    - dialog "تفاصيل المهارة" [active] [ref=f1e391]:
+      - generic [ref=f1e392]:
+        - heading "تفاصيل المهارة" [level=3] [ref=f1e393]
+        - button "إغلاق" [ref=f1e394]
+      - generic [ref=f1e398]:
+        - generic [ref=f1e405]:
+          - heading "أساسيات الويب" [level=4] [ref=f1e406]
+          - generic [ref=f1e407]: مبتدئ — مستوى صعوبة
+        - paragraph [ref=f1e409]: "ابدأ بفهم كيف يعمل الويب: المتصفح، الخادم، بروتوكول HTTP، ونظام أسماء النطاقات. هذه المعرفة تجعل كل ما تتعلمه لاحقاً أكثر وضوحاً."
+        - generic [ref=f1e410]:
+          - heading "مصادر تعلم مقترحة" [level=5] [ref=f1e411]
+          - list [ref=f1e414]:
+            - listitem [ref=f1e415]:
+              - link "مصدر تعليمي كيف يعمل الإنترنت (MDN)" [ref=f1e416] [cursor=pointer]:
+                - /url: https://developer.mozilla.org/ar/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
+                - generic [ref=f1e417]:
+                  - generic [ref=f1e418]: مصدر تعليمي
+                  - generic [ref=f1e419]: كيف يعمل الإنترنت (MDN)
+            - listitem [ref=f1e424]:
+              - link "مقال سلسلة How Browsers Work" [ref=f1e425] [cursor=pointer]:
+                - /url: https://web.dev/articles/howbrowserswork
+                - generic [ref=f1e426]:
+                  - generic [ref=f1e427]: مقال
+                  - generic [ref=f1e428]: سلسلة How Browsers Work
+      - generic [ref=f1e433]:
+        - button "إغلاق" [ref=f1e434]
+        - button "تحديد كمكتمل" [ref=f1e435]
+  - contentinfo [ref=f1e47]:
+    - generic [ref=f1e48]:
+      - generic [ref=f1e49]:
+        - generic [ref=f1e50]:
+          - link "CodePath" [ref=f1e51] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f1e58]: منصة عربية مجانية لتعليم البرمجة عبر خرائط طريق تفاعلية واضحة الخطوات. تعلّم، تابع تقدمك، وأتقن أي مجال برمجي تحلم به — خطوة بخطوة.
+          - generic [ref=f1e59]:
+            - link "GitHub" [ref=f1e60] [cursor=pointer]:
+              - /url: "#"
+            - link "X (Twitter)" [ref=f1e65] [cursor=pointer]:
+              - /url: "#"
+            - link "LinkedIn" [ref=f1e69] [cursor=pointer]:
+              - /url: "#"
+            - link "YouTube" [ref=f1e73] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=f1e77]:
+          - heading "روابط سريعة" [level=4] [ref=f1e78]
+          - list [ref=f1e79]:
+            - listitem [ref=f1e80]:
+              - link "الرئيسية" [ref=f1e81] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f1e83]:
+              - link "مجالات البرمجة" [ref=f1e84] [cursor=pointer]:
+                - /url: /fields
+            - listitem [ref=f1e86]:
+              - link "خرائط الطريق" [ref=f1e87] [cursor=pointer]:
+                - /url: /roadmaps
+            - listitem [ref=f1e89]:
+              - link "عن المنصة" [ref=f1e90] [cursor=pointer]:
+                - /url: /about
+        - generic [ref=f1e92]:
+          - heading "أشهر المجالات" [level=4] [ref=f1e93]
+          - list [ref=f1e94]:
+            - listitem [ref=f1e95]:
+              - link "تطوير الواجهات الأمامية" [ref=f1e96] [cursor=pointer]:
+                - /url: /fields/frontend
+            - listitem [ref=f1e98]:
+              - link "تطوير الواجهات الخلفية" [ref=f1e99] [cursor=pointer]:
+                - /url: /fields/backend
+            - listitem [ref=f1e101]:
+              - link "تطوير تطبيقات الموبايل" [ref=f1e102] [cursor=pointer]:
+                - /url: /fields/mobile
+            - listitem [ref=f1e104]:
+              - link "الذكاء الاصطناعي والتعلم الآلي" [ref=f1e105] [cursor=pointer]:
+                - /url: /fields/ai-ml
+            - listitem [ref=f1e107]:
+              - link "ديف أوبس (DevOps)" [ref=f1e108] [cursor=pointer]:
+                - /url: /fields/devops
+      - generic [ref=f1e110]:
+        - paragraph [ref=f1e111]: صُنع بـوCodePath © 2026
+        - button "العودة للأعلى" [ref=f1e115]

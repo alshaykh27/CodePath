@@ -1,0 +1,64 @@
+- generic [ref=f2e3]:
+  - banner [ref=f2e4]:
+    - navigation [ref=f2e5]:
+      - link "CodePath home" [ref=f2e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f2e12]: CodePath
+      - generic [ref=f2e13]:
+        - button "Switch to Arabic" [ref=f2e14]:
+          - generic [ref=f2e19]: ع
+        - button "Switch to dark mode" [ref=f2e20]
+        - button "Open menu" [ref=f2e24]
+  - paragraph [ref=f2e33]: Loading...
+  - contentinfo [ref=f2e34]:
+    - generic [ref=f2e35]:
+      - generic [ref=f2e36]:
+        - generic [ref=f2e37]:
+          - link "CodePath" [ref=f2e38] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f2e45]: A free educational platform for learning programming through clear, interactive roadmaps. Learn, track your progress, and master any programming field you dream of — step by step.
+          - generic [ref=f2e46]:
+            - link "GitHub" [ref=f2e47] [cursor=pointer]:
+              - /url: "#"
+            - link "X (Twitter)" [ref=f2e52] [cursor=pointer]:
+              - /url: "#"
+            - link "LinkedIn" [ref=f2e56] [cursor=pointer]:
+              - /url: "#"
+            - link "YouTube" [ref=f2e60] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=f2e64]:
+          - heading "Quick links" [level=4] [ref=f2e65]
+          - list [ref=f2e66]:
+            - listitem [ref=f2e67]:
+              - link "Home" [ref=f2e68] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f2e70]:
+              - link "Programming fields" [ref=f2e71] [cursor=pointer]:
+                - /url: /fields
+            - listitem [ref=f2e73]:
+              - link "Roadmaps" [ref=f2e74] [cursor=pointer]:
+                - /url: /roadmaps
+            - listitem [ref=f2e76]:
+              - link "About" [ref=f2e77] [cursor=pointer]:
+                - /url: /about
+        - generic [ref=f2e79]:
+          - heading "Popular fields" [level=4] [ref=f2e80]
+          - list [ref=f2e81]:
+            - listitem [ref=f2e82]:
+              - link "Frontend Development" [ref=f2e83] [cursor=pointer]:
+                - /url: /fields/frontend
+            - listitem [ref=f2e85]:
+              - link "Backend Development" [ref=f2e86] [cursor=pointer]:
+                - /url: /fields/backend
+            - listitem [ref=f2e88]:
+              - link "Mobile Development" [ref=f2e89] [cursor=pointer]:
+                - /url: /fields/mobile
+            - listitem [ref=f2e91]:
+              - link "AI & Machine Learning" [ref=f2e92] [cursor=pointer]:
+                - /url: /fields/ai-ml
+            - listitem [ref=f2e94]:
+              - link "DevOps & Automation" [ref=f2e95] [cursor=pointer]:
+                - /url: /fields/devops
+      - generic [ref=f2e97]:
+        - paragraph [ref=f2e98]: Made withand CodePath © 2026
+        - button "Back to top" [ref=f2e102]

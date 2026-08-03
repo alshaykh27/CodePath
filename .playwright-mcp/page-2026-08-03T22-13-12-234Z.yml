@@ -1,0 +1,64 @@
+- generic [ref=f2e3]:
+  - banner [ref=f2e4]:
+    - navigation [ref=f2e5]:
+      - link "CodePath الرئيسية" [ref=f2e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f2e12]: CodePath
+      - generic [ref=f2e13]:
+        - button "التبديل إلى اللغة الإنجليزية" [ref=f2e14]:
+          - generic [ref=f2e19]: EN
+        - button "التبديل إلى الوضع الفاتح" [ref=f2e20]
+        - button "فتح القائمة" [ref=f2e28]
+  - paragraph [ref=f2e37]: جارِ التحميل...
+  - contentinfo [ref=f2e38]:
+    - generic [ref=f2e39]:
+      - generic [ref=f2e40]:
+        - generic [ref=f2e41]:
+          - link "CodePath" [ref=f2e42] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=f2e49]: منصة عربية مجانية لتعليم البرمجة عبر خرائط طريق تفاعلية واضحة الخطوات. تعلّم، تابع تقدمك، وأتقن أي مجال برمجي تحلم به — خطوة بخطوة.
+          - generic [ref=f2e50]:
+            - link "GitHub" [ref=f2e51] [cursor=pointer]:
+              - /url: "#"
+            - link "X (Twitter)" [ref=f2e56] [cursor=pointer]:
+              - /url: "#"
+            - link "LinkedIn" [ref=f2e60] [cursor=pointer]:
+              - /url: "#"
+            - link "YouTube" [ref=f2e64] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=f2e68]:
+          - heading "روابط سريعة" [level=4] [ref=f2e69]
+          - list [ref=f2e70]:
+            - listitem [ref=f2e71]:
+              - link "الرئيسية" [ref=f2e72] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f2e74]:
+              - link "مجالات البرمجة" [ref=f2e75] [cursor=pointer]:
+                - /url: /fields
+            - listitem [ref=f2e77]:
+              - link "خرائط الطريق" [ref=f2e78] [cursor=pointer]:
+                - /url: /roadmaps
+            - listitem [ref=f2e80]:
+              - link "عن المنصة" [ref=f2e81] [cursor=pointer]:
+                - /url: /about
+        - generic [ref=f2e83]:
+          - heading "أشهر المجالات" [level=4] [ref=f2e84]
+          - list [ref=f2e85]:
+            - listitem [ref=f2e86]:
+              - link "تطوير الواجهات الأمامية" [ref=f2e87] [cursor=pointer]:
+                - /url: /fields/frontend
+            - listitem [ref=f2e89]:
+              - link "تطوير الواجهات الخلفية" [ref=f2e90] [cursor=pointer]:
+                - /url: /fields/backend
+            - listitem [ref=f2e92]:
+              - link "تطوير تطبيقات الموبايل" [ref=f2e93] [cursor=pointer]:
+                - /url: /fields/mobile
+            - listitem [ref=f2e95]:
+              - link "الذكاء الاصطناعي والتعلم الآلي" [ref=f2e96] [cursor=pointer]:
+                - /url: /fields/ai-ml
+            - listitem [ref=f2e98]:
+              - link "ديف أوبس (DevOps)" [ref=f2e99] [cursor=pointer]:
+                - /url: /fields/devops
+      - generic [ref=f2e101]:
+        - paragraph [ref=f2e102]: صُنع بـوCodePath © 2026
+        - button "العودة للأعلى" [ref=f2e106]

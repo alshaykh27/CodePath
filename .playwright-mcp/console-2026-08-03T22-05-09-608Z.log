@@ -1,0 +1,4 @@
+[     531ms] [INFO] (Glean.core.Upload.PingUploadManager) Ping d94ba665-bc0c-47b5-ab79-af5c1c85e8f1 successfully sent 200. @ https://developer.mozilla.org/static/client/4585.458a2b03d77c78d5.js:1
+[     828ms] [INFO] (Glean.core.Upload.PingUploadManager) Ping e06f7360-29ee-468f-9bfc-885573a43aa0 successfully sent 200. @ https://developer.mozilla.org/static/client/4585.458a2b03d77c78d5.js:1
+[    1013ms] [INFO] (Glean.core.Upload.PingUploadManager) Ping 1a63ab12-981b-4e00-8e42-87b61231ab88 successfully sent 200. @ https://developer.mozilla.org/static/client/4585.458a2b03d77c78d5.js:1
+[    1020ms] [INFO] (Glean.core.Upload.PingUploadManager) Ping 8e923e32-dd7d-4f39-9eae-84fd2864d1b8 successfully sent 200. @ https://developer.mozilla.org/static/client/4585.458a2b03d77c78d5.js:1

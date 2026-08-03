@@ -76,7 +76,7 @@ export default function FieldDetail() {
   return (
     <>
       <AnimatedBackground />
-      <section className="relative mx-auto max-w-7xl px-4 pt-28 pb-20 sm:px-6 lg:px-8">
+      <section className="relative mx-auto w-full max-w-7xl px-4 pt-28 pb-20 sm:px-6 lg:px-8">
         {/* مسار التنقل */}
         <ScrollReveal variant="fade-down">
           <nav className="flex items-center gap-2 text-sm font-semibold text-slate-500 dark:text-slate-400" aria-label={t("nav.home")}>
@@ -104,8 +104,8 @@ export default function FieldDetail() {
                 >
                   <field.icon size={40} />
                 </motion.span>
-                <div>
-                  <h1 className="font-display text-3xl font-extrabold text-white sm:text-4xl">
+                <div className="min-w-0">
+                  <h1 className="break-words font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl">
                     {field.name}
                   </h1>
                   <p className="mt-1 text-sm font-semibold text-white/80">{roadmap.tagline}</p>

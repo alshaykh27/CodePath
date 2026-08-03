@@ -1,0 +1,78 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - navigation [ref=e5]:
+      - link "CodePath home" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e12]: CodePath
+      - list [ref=e13]:
+        - listitem [ref=e14]:
+          - link "Home" [ref=e15] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e16]:
+          - link "Fields" [ref=e17] [cursor=pointer]:
+            - /url: /fields
+        - listitem [ref=e19]:
+          - link "Roadmaps" [ref=e20] [cursor=pointer]:
+            - /url: /roadmaps
+        - listitem [ref=e21]:
+          - link "About" [ref=e22] [cursor=pointer]:
+            - /url: /about
+      - generic [ref=e23]:
+        - button "Switch to Arabic" [ref=e24]:
+          - generic [ref=e29]: ع
+        - button "Switch to light mode" [ref=e30]
+        - link "Start your journey" [ref=e38] [cursor=pointer]:
+          - /url: /fields
+  - paragraph [ref=e46]: Loading...
+  - contentinfo [ref=e47]:
+    - generic [ref=e48]:
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - link "CodePath" [ref=e51] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=e58]: A free educational platform for learning programming through clear, interactive roadmaps. Learn, track your progress, and master any programming field you dream of — step by step.
+          - generic [ref=e59]:
+            - link "GitHub" [ref=e60] [cursor=pointer]:
+              - /url: "#"
+            - link "X (Twitter)" [ref=e65] [cursor=pointer]:
+              - /url: "#"
+            - link "LinkedIn" [ref=e69] [cursor=pointer]:
+              - /url: "#"
+            - link "YouTube" [ref=e73] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e77]:
+          - heading "Quick links" [level=4] [ref=e78]
+          - list [ref=e79]:
+            - listitem [ref=e80]:
+              - link "Home" [ref=e81] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e83]:
+              - link "Programming fields" [ref=e84] [cursor=pointer]:
+                - /url: /fields
+            - listitem [ref=e86]:
+              - link "Roadmaps" [ref=e87] [cursor=pointer]:
+                - /url: /roadmaps
+            - listitem [ref=e89]:
+              - link "About" [ref=e90] [cursor=pointer]:
+                - /url: /about
+        - generic [ref=e92]:
+          - heading "Popular fields" [level=4] [ref=e93]
+          - list [ref=e94]:
+            - listitem [ref=e95]:
+              - link "Frontend Development" [ref=e96] [cursor=pointer]:
+                - /url: /fields/frontend
+            - listitem [ref=e98]:
+              - link "Backend Development" [ref=e99] [cursor=pointer]:
+                - /url: /fields/backend
+            - listitem [ref=e101]:
+              - link "Mobile Development" [ref=e102] [cursor=pointer]:
+                - /url: /fields/mobile
+            - listitem [ref=e104]:
+              - link "AI & Machine Learning" [ref=e105] [cursor=pointer]:
+                - /url: /fields/ai-ml
+            - listitem [ref=e107]:
+              - link "DevOps & Automation" [ref=e108] [cursor=pointer]:
+                - /url: /fields/devops
+      - generic [ref=e110]:
+        - paragraph [ref=e111]: Made withand CodePath © 2026
+        - button "Back to top" [ref=e115]

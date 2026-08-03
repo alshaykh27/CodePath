@@ -33,7 +33,7 @@ export default function Roadmap() {
   return (
     <>
       <AnimatedBackground dots={false} />
-      <section className="relative mx-auto max-w-7xl px-4 pt-32 pb-20 sm:px-6 lg:px-8">
+      <section className="relative mx-auto w-full max-w-7xl px-4 pt-32 pb-20 sm:px-6 lg:px-8">
         <ScrollReveal variant="fade-down" className="mb-14 text-center">
           <span className="inline-flex items-center gap-2 rounded-full glass px-4 py-2 text-sm font-bold text-primary dark:text-primary-lighter">
             <Map size={16} />
