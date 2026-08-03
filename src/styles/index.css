@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+/* ===== Dark Mode variant (class-based) ===== */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ===== Design System / Brand Colors ===== */
+@theme {
+  --color-primary: #6d5df6;
+  --color-primary-light: #8b7cff;
+  --color-primary-lighter: #a99fff;
+  --color-primary-dark: #5b4ae2;
+  --color-secondary: #22d3ee;
+  --color-secondary-dark: #0ea5b7;
+  --color-accent: #f472b6;
+  --color-accent-dark: #e0438f;
+
+  --font-sans: "Inter", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "Cairo", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", "Cairo", sans-serif;
+
+  --shadow-glow: 0 0 40px -8px rgba(109, 93, 246, 0.55);
+  --shadow-glow-cyan: 0 0 40px -8px rgba(34, 211, 238, 0.5);
+  --shadow-card: 0 10px 40px -12px rgba(0, 0, 0, 0.18);
+
+  --animate-blob: blob 16s ease-in-out infinite;
+  --animate-blob-slow: blob 22s ease-in-out infinite reverse;
+  --animate-shimmer: shimmer 2.2s linear infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-spin-slow: spin 3.5s linear infinite;
+  --animate-gradient: gradient-shift 8s ease infinite;
+}
+
+/* ===== Base ===== */
+html,
+body {
+  font-family: var(--font-arabic);
+  scroll-behavior: smooth;
+}
+
+/* اللغة الإنجليزية: خط Inter الأساسي بدلاً من Cairo */
+html[lang="en"] body,
+html[lang="en"] input,
+html[lang="en"] button,
+html[lang="en"] textarea,
+html[lang="en"] select {
+  font-family: var(--font-sans);
+}
+html[lang="en"] .font-display {
+  font-family: "Space Grotesk", "Inter", "Cairo", sans-serif;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #f8fafc;
+  color: #0f172a;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+.dark body {
+  background-color: #0b0c1a;
+  color: #e2e8f0;
+}
+
+::selection {
+  background: rgba(109, 93, 246, 0.35);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-primary), var(--color-secondary));
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--color-primary-dark), var(--color-secondary-dark));
+}
+
+/* ===== Utilities ===== */
+.glass {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+.dark .glass {
+  background: rgba(17, 18, 32, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-strong {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+.dark .glass-strong {
+  background: rgba(15, 16, 30, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, var(--color-primary-light), var(--color-secondary), var(--color-accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-grid {
+  background-image:
+    linear-gradient(to left, rgba(109, 93, 246, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(109, 93, 246, 0.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Keyframe animations used by --animate-* tokens */
+@keyframes blob {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  25% {
+    transform: translate(40px, -50px) scale(1.15);
+  }
+  50% {
+    transform: translate(-30px, 30px) scale(0.9);
+  }
+  75% {
+    transform: translate(30px, 50px) scale(1.05);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes gradient-shift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Blinking caret for the typing effect */
+.typing-caret {
+  display: inline-block;
+  width: 3px;
+  height: 1em;
+  margin-inline-start: 2px;
+  vertical-align: text-bottom;
+  background: currentColor;
+  animation: caret-blink 0.9s steps(1) infinite;
+}
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Roadmap node pulse ring for un-completed focus */
+.roadmap-node:focus-visible {
+  outline: 2px solid var(--color-secondary);
+  outline-offset: 3px;
+}

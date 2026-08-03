@@ -1,0 +1,161 @@
+{
+  "id": "backend",
+  "name": "خريطة طريق تطوير الواجهات الخلفية",
+  "nameEn": "Backend Development Roadmap",
+  "tagline": "من لغة البرمجة حتى قواعد البيانات والـ APIs",
+  "taglineEn": "From programming languages to databases and APIs",
+  "summary": "مسار عملي يبدأ بالحاسوب ونظام التشغيل، ينتقل للغات الخوادم، ثم قواعد البيانات وبناء واجهات API آمنة وقابلة للتوسع.",
+  "summaryEn": "A practical path that starts with computers and operating systems, moves to server-side languages, then databases and building secure, scalable APIs.",
+  "nodes": [
+    {
+      "id": "os-fundamentals",
+      "title": "أساسيات الحاسوب ونظام التشغيل",
+      "titleEn": "Computer & OS Fundamentals",
+      "description": "افهم كيف تعمل أنظمة التشغيل، إدارة الذاكرة، العمليات، والشبكات. هذه الأساسيات تفرّق المطوّر الناضج عن المبتدئ.",
+      "descriptionEn": "Understand how operating systems, memory management, processes, and networking work. These fundamentals separate a mature developer from a beginner.",
+      "icon": "cpu",
+      "level": "beginner",
+      "resources": [
+        { "title": "How Operating Systems Work", "titleEn": "How Operating Systems Work", "url": "https://www.kernel.org/doc/html/latest/", "type": "مصدر تعليمي", "typeEn": "Learning resource" },
+        { "title": "Networking Basics", "titleEn": "Networking Basics", "url": "https://developer.mozilla.org/ar/docs/Learn_web_development/Extensions/HTTP", "type": "مقال", "typeEn": "Article" }
+      ],
+      "children": ["git", "javascript-backend"]
+    },
+    {
+      "id": "git",
+      "title": "Git و GitHub",
+      "titleEn": "Git & GitHub",
+      "description": "إدارة الكود وتتبع التغييرات والعمل الجماعي عبر الفروع و Pull Requests. مهارة أساسية قبل أي مشروع حقيقي.",
+      "descriptionEn": "Manage code, track changes, and collaborate via branches and pull requests. An essential skill before any real project.",
+      "icon": "git-branch",
+      "level": "beginner",
+      "resources": [
+        { "title": "Git Docs", "titleEn": "Git Docs", "url": "https://git-scm.com/doc", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": []
+    },
+    {
+      "id": "javascript-backend",
+      "title": "JavaScript لبيئة الخادم (Node.js)",
+      "titleEn": "Server-Side JavaScript (Node.js)",
+      "description": "استخدم نفس لغة الواجهات لبناء الخوادم. تعلم Node.js والوحدات ونظام الحزم npm.",
+      "descriptionEn": "Use the same language as the frontend to build servers. Learn Node.js, modules, and the npm package system.",
+      "icon": "node",
+      "level": "beginner",
+      "resources": [
+        { "title": "Node.js Docs", "titleEn": "Node.js Docs", "url": "https://nodejs.org/docs/latest/api/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Node.js بالعربية", "titleEn": "Node.js Learn", "url": "https://nodejs.org/learn", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["express"]
+    },
+    {
+      "id": "express",
+      "title": "Express.js وأطر الخوادم",
+      "titleEn": "Express.js & Server Frameworks",
+      "description": "ابنِ خوادم وواجهات REST بسرعة مع Express، وتعلم التعامل مع الطلبات، والوسائط، والأخطاء.",
+      "descriptionEn": "Build servers and REST APIs quickly with Express, and learn to handle requests, middleware, and errors.",
+      "icon": "server",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Express Docs", "titleEn": "Express Docs", "url": "https://expressjs.com/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["databases", "authentication"]
+    },
+    {
+      "id": "databases",
+      "title": "قواعد البيانات",
+      "titleEn": "Databases",
+      "description": "فهم قواعد البيانات العلائقية (SQL مثل PostgreSQL) وغير العلائقية (MongoDB) وكيفية التصميم والفهرسة.",
+      "descriptionEn": "Understand relational databases (SQL like PostgreSQL) and non-relational ones (MongoDB), plus design and indexing.",
+      "icon": "database",
+      "level": "intermediate",
+      "resources": [
+        { "title": "PostgreSQL Docs", "titleEn": "PostgreSQL Docs", "url": "https://www.postgresql.org/docs/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "MongoDB Docs", "titleEn": "MongoDB Docs", "url": "https://www.mongodb.com/docs/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["api-design"]
+    },
+    {
+      "id": "authentication",
+      "title": "المصادقة والأمان",
+      "titleEn": "Authentication & Security",
+      "description": "طبق الـ Sessions و JWT و OAuth، وشفر كلمات المرور، وطبق مبادئ OWASP لحماية تطبيقاتك.",
+      "descriptionEn": "Implement Sessions, JWT, and OAuth, hash passwords, and apply OWASP principles to protect your applications.",
+      "icon": "shield",
+      "level": "intermediate",
+      "resources": [
+        { "title": "OWASP Top Ten", "titleEn": "OWASP Top Ten", "url": "https://owasp.org/www-project-top-ten/", "type": "مرجع", "typeEn": "Reference" },
+        { "title": "JWT.io", "titleEn": "JWT.io", "url": "https://jwt.io/", "type": "مرجع", "typeEn": "Reference" }
+      ],
+      "children": []
+    },
+    {
+      "id": "api-design",
+      "title": "تصميم الـ APIs",
+      "titleEn": "API Design",
+      "description": "صمّم واجهات برمجية نظيفة ومتسقة عبر REST، وتعلم أفضل ممارسات التسمية والخطأ والترقيم.",
+      "descriptionEn": "Design clean, consistent APIs with REST, and learn best practices for naming, errors, and versioning.",
+      "icon": "api",
+      "level": "intermediate",
+      "resources": [
+        { "title": "REST API Best Practices", "titleEn": "REST API Best Practices", "url": "https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/", "type": "مقال", "typeEn": "Article" }
+      ],
+      "children": ["testing-backend", "docker-backend"]
+    },
+    {
+      "id": "testing-backend",
+      "title": "اختبار الواجهات الخلفية",
+      "titleEn": "Backend Testing",
+      "description": "اكتب اختبارات الوحدات والتكامل مع Jest أو Vitest، وتعلم الاختبار الوهمي (Mocking) واختبار الـ APIs.",
+      "descriptionEn": "Write unit and integration tests with Jest or Vitest, and learn mocking and API testing.",
+      "icon": "test",
+      "level": "advanced",
+      "resources": [
+        { "title": "Jest Docs", "titleEn": "Jest Docs", "url": "https://jestjs.io/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Supertest", "titleEn": "Supertest", "url": "https://www.npmjs.com/package/supertest", "type": "مكتبة", "typeEn": "Library" }
+      ],
+      "children": []
+    },
+    {
+      "id": "docker-backend",
+      "title": "Docker والحاويات",
+      "titleEn": "Docker & Containers",
+      "description": "غلف تطبيقك في حاوية Docker ليعمل في أي بيئة، وفهم أساسيات الـ Compose والمتغيرات البيئية.",
+      "descriptionEn": "Package your app in a Docker container so it runs anywhere, and understand the basics of Compose and environment variables.",
+      "icon": "docker",
+      "level": "advanced",
+      "resources": [
+        { "title": "Docker Docs", "titleEn": "Docker Docs", "url": "https://docs.docker.com/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["deployment-backend", "performance-backend"]
+    },
+    {
+      "id": "deployment-backend",
+      "title": "النشر والاستضافة",
+      "titleEn": "Deployment & Hosting",
+      "description": "انشر خوادمك على المنصات السحابية، وربطها بقواعد البيانات، وتجهيزها بـ Reverse Proxy مثل Nginx.",
+      "descriptionEn": "Deploy your servers to cloud platforms, connect them to databases, and set them up behind a reverse proxy like Nginx.",
+      "icon": "rocket",
+      "level": "advanced",
+      "resources": [
+        { "title": "Nginx Docs", "titleEn": "Nginx Docs", "url": "https://nginx.org/en/docs/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Railway/Render Docs", "titleEn": "Railway/Render Docs", "url": "https://docs.render.com/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": []
+    },
+    {
+      "id": "performance-backend",
+      "title": "الأداء وقابلية التوسع",
+      "titleEn": "Performance & Scalability",
+      "description": "تعلّم التخزين المؤقت (Caching) مع Redis، الـ Queues، وبناء أنظمة تتحمل الضغط العالي.",
+      "descriptionEn": "Learn caching with Redis, message queues, and building systems that withstand high load.",
+      "icon": "gauge",
+      "level": "advanced",
+      "resources": [
+        { "title": "Redis Docs", "titleEn": "Redis Docs", "url": "https://redis.io/docs/latest/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "System Design Primer", "titleEn": "System Design Primer", "url": "https://github.com/donnemartin/system-design-primer", "type": "مرجع", "typeEn": "Reference" }
+      ],
+      "children": []
+    }
+  ]
+}

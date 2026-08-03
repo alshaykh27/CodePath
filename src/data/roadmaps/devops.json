@@ -1,0 +1,133 @@
+{
+  "id": "devops",
+  "name": "خريطة طريق ديف أوبس (DevOps)",
+  "nameEn": "DevOps Roadmap",
+  "tagline": "من لينكس حتى Kubernetes و CI/CD",
+  "taglineEn": "From Linux to Kubernetes and CI/CD",
+  "summary": "مسار عملي لأتمتة دورة حياة البرمجيات: البنية التحتية، الحاويات، التنسيق، وخطوط النشر المستمر.",
+  "summaryEn": "A practical path to automating the software lifecycle: infrastructure, containers, orchestration, and continuous deployment pipelines.",
+  "nodes": [
+    {
+      "id": "linux",
+      "title": "نظام Linux والـ CLI",
+      "titleEn": "Linux & the CLI",
+      "description": "ابدأ من الصفر: أوامر الطرفية، نظام الملفات، الصلاحيات، واتصالات SSH. هذا هو أساس كل شيء في DevOps.",
+      "descriptionEn": "Start from scratch: terminal commands, the filesystem, permissions, and SSH connections. This is the foundation of everything in DevOps.",
+      "icon": "terminal",
+      "level": "beginner",
+      "resources": [
+        { "title": "Linux Journey", "titleEn": "Linux Journey", "url": "https://linuxjourney.com/", "type": "دورة", "typeEn": "Course" },
+        { "title": "Ubuntu Docs", "titleEn": "Ubuntu Docs", "url": "https://ubuntu.com/server/docs", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["networking", "bash"]
+    },
+    {
+      "id": "networking",
+      "title": "أساسيات الشبكات",
+      "titleEn": "Networking Basics",
+      "description": "افهم الـ IP و DNS و HTTP و الـ Ports، وأدوات مثل ping و curl و traceroute لاستكشاف الأخطاء.",
+      "descriptionEn": "Understand IP, DNS, HTTP, and ports, plus tools like ping, curl, and traceroute for troubleshooting.",
+      "icon": "globe",
+      "level": "beginner",
+      "resources": [
+        { "title": "Computer Networking (OSI)", "titleEn": "Computer Networking (OSI)", "url": "https://www.cloudflare.com/learning/network-layer/what-is-the-osi-model/", "type": "مقال", "typeEn": "Article" }
+      ],
+      "children": []
+    },
+    {
+      "id": "bash",
+      "title": "أتمتة الـ Bash Scripts",
+      "titleEn": "Bash Scripting",
+      "description": "اكتب سكربتات لأتمتة المهام المتكررة: المتغيرات، الحلقات، الشروط، والمهام المجدولة بـ cron.",
+      "descriptionEn": "Write scripts to automate repetitive tasks: variables, loops, conditionals, and cron scheduled jobs.",
+      "icon": "file-code",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Bash Guide", "titleEn": "Bash Guide", "url": "https://www.gnu.org/software/bash/manual/bash.html", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["git-devops"]
+    },
+    {
+      "id": "git-devops",
+      "title": "Git وأتمتة النشر",
+      "titleEn": "Git & Deployment Automation",
+      "description": "أتقن Git على مستوى الفريق: الـ Branches، الـ Rebase، الـ Git Hooks، وأنماط عمل مثل Git Flow.",
+      "descriptionEn": "Master team-level Git: branches, rebase, Git hooks, and workflows like Git Flow.",
+      "icon": "git-branch",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Pro Git Book", "titleEn": "Pro Git Book", "url": "https://git-scm.com/book/ar/v2", "type": "كتاب", "typeEn": "Book" }
+      ],
+      "children": ["ci-cd", "docker"]
+    },
+    {
+      "id": "ci-cd",
+      "title": "التكامل والنشر المستمر (CI/CD)",
+      "titleEn": "CI/CD",
+      "description": "ابنِ خطوط أنابيب تلقائية مع GitHub Actions أو GitLab CI لاختبار الكود ونشره تلقائياً.",
+      "descriptionEn": "Build automated pipelines with GitHub Actions or GitLab CI to test and deploy code automatically.",
+      "icon": "workflow",
+      "level": "intermediate",
+      "resources": [
+        { "title": "GitHub Actions Docs", "titleEn": "GitHub Actions Docs", "url": "https://docs.github.com/ar/actions", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "GitLab CI Docs", "titleEn": "GitLab CI Docs", "url": "https://docs.gitlab.com/ci/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": []
+    },
+    {
+      "id": "docker",
+      "title": "Docker والحاويات",
+      "titleEn": "Docker & Containers",
+      "description": "ابنِ الصور، وأدر الحاويات والشبكات والحجم، واستخدم Docker Compose لإدارة الخدمات المتعددة.",
+      "descriptionEn": "Build images, manage containers, networks, and volumes, and use Docker Compose for multi-service setups.",
+      "icon": "docker",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Docker Docs", "titleEn": "Docker Docs", "url": "https://docs.docker.com/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["kubernetes", "terraform"]
+    },
+    {
+      "id": "kubernetes",
+      "title": "Kubernetes",
+      "titleEn": "Kubernetes",
+      "description": "نظّم الحاويات على مستوى الإنتاج: الـ Pods و Deployments و Services و الـ Helm Charts.",
+      "descriptionEn": "Orchestrate containers at production scale: Pods, Deployments, Services, and Helm Charts.",
+      "icon": "k8s",
+      "level": "advanced",
+      "resources": [
+        { "title": "Kubernetes Docs", "titleEn": "Kubernetes Docs", "url": "https://kubernetes.io/docs/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Kube Academy", "titleEn": "Kube Academy", "url": "https://kube.academy/", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["observability"]
+    },
+    {
+      "id": "terraform",
+      "title": "البنية التحتية ككود (IaC)",
+      "titleEn": "Infrastructure as Code (IaC)",
+      "description": "عرفّ البنية التحتية بالكود مع Terraform و Ansible لتكرار البيئات بموثوقية ودون تدخل يدوي.",
+      "descriptionEn": "Define infrastructure as code with Terraform and Ansible to reproduce environments reliably without manual intervention.",
+      "icon": "layers",
+      "level": "advanced",
+      "resources": [
+        { "title": "Terraform Docs", "titleEn": "Terraform Docs", "url": "https://developer.hashicorp.com/terraform/docs", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Ansible Docs", "titleEn": "Ansible Docs", "url": "https://docs.ansible.com/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": []
+    },
+    {
+      "id": "observability",
+      "title": "المراقبة والملاحظة (Observability)",
+      "titleEn": "Monitoring & Observability",
+      "description": "راقب أنظمتك بالمقاييس والسجلات والتتبعات عبر Prometheus و Grafana و ELK Stack.",
+      "descriptionEn": "Monitor your systems with metrics, logs, and traces using Prometheus, Grafana, and the ELK Stack.",
+      "icon": "monitor",
+      "level": "advanced",
+      "resources": [
+        { "title": "Prometheus Docs", "titleEn": "Prometheus Docs", "url": "https://prometheus.io/docs/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Grafana Docs", "titleEn": "Grafana Docs", "url": "https://grafana.com/docs/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": []
+    }
+  ]
+}

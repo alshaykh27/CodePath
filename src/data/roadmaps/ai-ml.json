@@ -1,0 +1,136 @@
+{
+  "id": "ai-ml",
+  "name": "خريطة طريق الذكاء الاصطناعي والتعلم الآلي",
+  "nameEn": "AI & Machine Learning Roadmap",
+  "tagline": "من الرياضيات حتى نماذج اللغة الكبيرة",
+  "taglineEn": "From math to large language models",
+  "summary": "مسار معمّق يبدأ بأساسيات Python والرياضيات، يمر بكل خوارزميات التعلم، ويصل إلى التعلم العميق ونماذج LLMs الحديثة.",
+  "summaryEn": "An in-depth path that starts with Python and math fundamentals, covers learning algorithms, and reaches deep learning and modern LLMs.",
+  "nodes": [
+    {
+      "id": "python-basics",
+      "title": "أساسيات Python",
+      "titleEn": "Python Fundamentals",
+      "description": "اللغة الأساسية في الذكاء الاصطناعي. أتقن بنية اللغة، والبرمجة الكائنية، والتعامل مع المكتبات القياسية.",
+      "descriptionEn": "The core language of AI. Master the language syntax, OOP, and the standard library.",
+      "icon": "python",
+      "level": "beginner",
+      "resources": [
+        { "title": "Python Official Docs", "titleEn": "Python Official Docs", "url": "https://docs.python.org/3/tutorial/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Python للعرب", "titleEn": "Python for Arabic Learners", "url": "https://www.python.org/", "type": "مصدر", "typeEn": "Resource" }
+      ],
+      "children": ["math-stats", "pandas-numpy"]
+    },
+    {
+      "id": "math-stats",
+      "title": "الرياضيات والإحصاء",
+      "titleEn": "Math & Statistics",
+      "description": "افهم الجبر الخطي، التفاضل، الاحتمالات، والإحصاء الوصفي. هذه هي اللغة التي تتحدث بها خوارزميات التعلم.",
+      "descriptionEn": "Understand linear algebra, calculus, probability, and descriptive statistics. This is the language of learning algorithms.",
+      "icon": "brain",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Linear Algebra (Khan Academy)", "titleEn": "Linear Algebra (Khan Academy)", "url": "https://www.khanacademy.org/math/linear-algebra", "type": "دورة", "typeEn": "Course" },
+        { "title": "3Blue1Brown — Essence of Linear Algebra", "titleEn": "3Blue1Brown — Essence of Linear Algebra", "url": "https://www.youtube.com/watch?v=fNk_zzaMoSs", "type": "فيديو", "typeEn": "Video" }
+      ],
+      "children": []
+    },
+    {
+      "id": "pandas-numpy",
+      "title": "NumPy و Pandas",
+      "titleEn": "NumPy & Pandas",
+      "description": "تعامل مع البيانات باحترافية: المصفوفات، المعالجة، الدمج، والتحليل الاستكشافي للبيانات (EDA).",
+      "descriptionEn": "Work with data professionally: arrays, cleaning, merging, and exploratory data analysis (EDA).",
+      "icon": "chart",
+      "level": "beginner",
+      "resources": [
+        { "title": "NumPy Docs", "titleEn": "NumPy Docs", "url": "https://numpy.org/doc/stable/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Pandas Docs", "titleEn": "Pandas Docs", "url": "https://pandas.pydata.org/docs/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["ml-fundamentals"]
+    },
+    {
+      "id": "ml-fundamentals",
+      "title": "أساسيات التعلم الآلي",
+      "titleEn": "Machine Learning Fundamentals",
+      "description": "افهم المفاهيم الجوهرية: التعلم المراقب وغير المراقب، التحقق المتقاطع، Overfitting، والمقاييس.",
+      "descriptionEn": "Understand core concepts: supervised and unsupervised learning, cross-validation, overfitting, and metrics.",
+      "icon": "cpu",
+      "level": "intermediate",
+      "resources": [
+        { "title": "ML Course (Andrew Ng)", "titleEn": "ML Course (Andrew Ng)", "url": "https://www.coursera.org/learn/machine-learning", "type": "دورة", "typeEn": "Course" },
+        { "title": "Scikit-learn Docs", "titleEn": "Scikit-learn Docs", "url": "https://scikit-learn.org/stable/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["classical-ml"]
+    },
+    {
+      "id": "classical-ml",
+      "title": "خوارزميات التعلم الكلاسيكية",
+      "titleEn": "Classical ML Algorithms",
+      "description": "نفذ ونفهم الانحدار، أشجار القرار، الغابات العشوائية، التجمعات، وأساليب التجميع باستخدام Scikit-learn.",
+      "descriptionEn": "Implement and understand regression, decision trees, random forests, clustering, and ensemble methods with Scikit-learn.",
+      "icon": "layers",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Scikit-learn User Guide", "titleEn": "Scikit-learn User Guide", "url": "https://scikit-learn.org/stable/user_guide.html", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["deep-learning", "ml-ops"]
+    },
+    {
+      "id": "deep-learning",
+      "title": "التعلم العميق (Deep Learning)",
+      "titleEn": "Deep Learning",
+      "description": "ابنِ الشبكات العصبية باستخدام PyTorch أو TensorFlow: الـ CNNs للصور والـ RNNs/Transformers للنصوص.",
+      "descriptionEn": "Build neural networks with PyTorch or TensorFlow: CNNs for images and RNNs/Transformers for text.",
+      "icon": "network",
+      "level": "advanced",
+      "resources": [
+        { "title": "PyTorch Tutorials", "titleEn": "PyTorch Tutorials", "url": "https://pytorch.org/tutorials/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Fast.ai", "titleEn": "Fast.ai", "url": "https://course.fast.ai/", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["transformers", "generative-ai"]
+    },
+    {
+      "id": "ml-ops",
+      "title": "نشر النماذج (MLOps)",
+      "titleEn": "Model Deployment (MLOps)",
+      "description": "درّب ونشر النماذج في الإنتاج عبر MLflow و Docker، وابنِ واجهات API للاستدلال.",
+      "descriptionEn": "Train and deploy models to production with MLflow and Docker, and build inference APIs.",
+      "icon": "workflow",
+      "level": "advanced",
+      "resources": [
+        { "title": "MLflow Docs", "titleEn": "MLflow Docs", "url": "https://mlflow.org/docs/latest/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Made With ML", "titleEn": "Made With ML", "url": "https://madewithml.com/", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": []
+    },
+    {
+      "id": "transformers",
+      "title": "نماذج المحوّلات (Transformers)",
+      "titleEn": "Transformer Models",
+      "description": "افهم بنية Transformer وآلية الانتباه، واستخدم مكتبة Hugging Face مع النماذج المدربة مسبقاً.",
+      "descriptionEn": "Understand the Transformer architecture and attention mechanism, and use Hugging Face with pretrained models.",
+      "icon": "atom",
+      "level": "advanced",
+      "resources": [
+        { "title": "Hugging Face Course", "titleEn": "Hugging Face Course", "url": "https://huggingface.co/learn/nlp-course", "type": "دورة", "typeEn": "Course" },
+        { "title": "Attention Is All You Need", "titleEn": "Attention Is All You Need", "url": "https://arxiv.org/abs/1706.03762", "type": "ورقة بحثية", "typeEn": "Research paper" }
+      ],
+      "children": []
+    },
+    {
+      "id": "generative-ai",
+      "title": "الذكاء الاصطناعي التوليدي",
+      "titleEn": "Generative AI",
+      "description": "تعلّم هندسة الـ Prompts، وبناء تطبيقات باستخدام الـ LLMs و Retrieval-Augmented Generation (RAG).",
+      "descriptionEn": "Learn prompt engineering and build applications with LLMs and Retrieval-Augmented Generation (RAG).",
+      "icon": "sparkles",
+      "level": "advanced",
+      "resources": [
+        { "title": "LangChain Docs", "titleEn": "LangChain Docs", "url": "https://python.langchain.com/docs/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Prompt Engineering Guide", "titleEn": "Prompt Engineering Guide", "url": "https://www.promptingguide.ai/", "type": "دليل", "typeEn": "Guide" }
+      ],
+      "children": []
+    }
+  ]
+}

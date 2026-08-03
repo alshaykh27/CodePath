@@ -1,0 +1,133 @@
+{
+  "id": "mobile",
+  "name": "خريطة طريق تطوير تطبيقات الموبايل",
+  "nameEn": "Mobile Development Roadmap",
+  "tagline": "من الأساسيات حتى النشر على المتاجر",
+  "taglineEn": "From fundamentals to app store deployment",
+  "summary": "مسار شامل لبناء تطبيقات أندرويد و iOS متقاطعة المنصات، مع فهم عميق لنظام التشغيل وتجربة المستخدم.",
+  "summaryEn": "A complete path for building cross-platform Android and iOS apps, with a deep understanding of the OS and user experience.",
+  "nodes": [
+    {
+      "id": "mobile-basics",
+      "title": "أساسيات تطوير الموبايل",
+      "titleEn": "Mobile Development Basics",
+      "description": "افهم الفرق بين التطبيقات الأصلية ومتعددة المنصات والويب، وادرس مفاهيم دورة حياة التطبيق وأداء الأجهزة.",
+      "descriptionEn": "Understand the difference between native, cross-platform, and web apps, and study app lifecycle concepts and device performance.",
+      "icon": "smart-device",
+      "level": "beginner",
+      "resources": [
+        { "title": "Mobile Development Fundamentals", "titleEn": "Mobile Development Fundamentals", "url": "https://developer.android.com/get-started/overview", "type": "مصدر تعليمي", "typeEn": "Learning resource" }
+      ],
+      "children": ["dart", "react-native-basics"]
+    },
+    {
+      "id": "dart",
+      "title": "لغة Dart",
+      "titleEn": "Dart Language",
+      "description": "لغة Flutter الرسمية. تعلم الأساسيات البرمجية، البرمجة الكائنية، والتعامل مع الاستثناءات.",
+      "descriptionEn": "Flutter's official language. Learn programming basics, object-oriented programming, and exception handling.",
+      "icon": "code",
+      "level": "beginner",
+      "resources": [
+        { "title": "Dart Tour", "titleEn": "Dart Tour", "url": "https://dart.dev/language", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Dart Course", "titleEn": "Dart Course", "url": "https://dart.dev/codelabs", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["flutter"]
+    },
+    {
+      "id": "react-native-basics",
+      "title": "React Native الأساسيات",
+      "titleEn": "React Native Basics",
+      "description": "مسار بديل: استخدم JavaScript لبناء تطبيقات أصلية مع React Native وExpo.",
+      "descriptionEn": "An alternative path: use JavaScript to build native apps with React Native and Expo.",
+      "icon": "react",
+      "level": "beginner",
+      "resources": [
+        { "title": "React Native Docs", "titleEn": "React Native Docs", "url": "https://reactnative.dev/docs/getting-started", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Expo Docs", "titleEn": "Expo Docs", "url": "https://docs.expo.dev/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["rn-deploy"]
+    },
+    {
+      "id": "flutter",
+      "title": "إطار Flutter",
+      "titleEn": "Flutter Framework",
+      "description": "ابنِ واجهات جميلة عبر Flutter: الـ Widgets، التخطيط، الحالة، والتنقل بين الشاشات.",
+      "descriptionEn": "Build beautiful interfaces with Flutter: widgets, layout, state, and navigation between screens.",
+      "icon": "cube",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Flutter Docs", "titleEn": "Flutter Docs", "url": "https://docs.flutter.dev/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Flutter Widgets Catalog", "titleEn": "Flutter Widgets Catalog", "url": "https://docs.flutter.dev/ui/widgets", "type": "مرجع", "typeEn": "Reference" }
+      ],
+      "children": ["state-management", "flutter-api"]
+    },
+    {
+      "id": "state-management",
+      "title": "إدارة الحالة",
+      "titleEn": "State Management",
+      "description": "تعلم إدارة حالة التطبيق باحترافية عبر Provider أو Riverpod أو Bloc لفصل المنطق عن الواجهة.",
+      "descriptionEn": "Manage app state professionally with Provider, Riverpod, or Bloc to separate logic from the UI.",
+      "icon": "layers",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Riverpod", "titleEn": "Riverpod", "url": "https://riverpod.dev/", "type": "مكتبة", "typeEn": "Library" },
+        { "title": "Bloc", "titleEn": "Bloc", "url": "https://bloclibrary.dev/", "type": "مكتبة", "typeEn": "Library" }
+      ],
+      "children": []
+    },
+    {
+      "id": "flutter-api",
+      "title": "الربط مع الـ APIs والبيانات",
+      "titleEn": "APIs & Data Integration",
+      "description": "استهلك واجهات برمجية REST، وخزن البيانات محلياً باستخدام SQLite أو Hive، وأدر الحالة المتزامنة.",
+      "descriptionEn": "Consume REST APIs, store data locally with SQLite or Hive, and handle async state.",
+      "icon": "api",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Networking in Flutter", "titleEn": "Networking in Flutter", "url": "https://docs.flutter.dev/data-and-backend/networking", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["ui-ux", "testing-mobile"]
+    },
+    {
+      "id": "rn-deploy",
+      "title": "React Native النشر",
+      "titleEn": "React Native Deployment",
+      "description": "تعلم بناء التطبيقات الأصلية، الشهادات، والتحضير للنشر على متجري أندرويد و Apple.",
+      "descriptionEn": "Learn native builds, certificates, and preparing for release on the Android and Apple stores.",
+      "icon": "rocket",
+      "level": "advanced",
+      "resources": [
+        { "title": "Publishing to Stores", "titleEn": "Publishing to Stores", "url": "https://reactnative.dev/docs/publishing-to-app-store", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["ui-ux"]
+    },
+    {
+      "id": "ui-ux",
+      "title": "تجربة المستخدم للجوال",
+      "titleEn": "Mobile UX/UI",
+      "description": "طبق مبادئ الـ UX و Design Systems، والتزم بإرشادات Material Design و Human Interface Guidelines.",
+      "descriptionEn": "Apply UX principles and design systems, and follow Material Design and Human Interface Guidelines.",
+      "icon": "sparkles",
+      "level": "advanced",
+      "resources": [
+        { "title": "Material Design", "titleEn": "Material Design", "url": "https://m3.material.io/", "type": "مرجع", "typeEn": "Reference" },
+        { "title": "Human Interface Guidelines", "titleEn": "Human Interface Guidelines", "url": "https://developer.apple.com/design/human-interface-guidelines/", "type": "مرجع", "typeEn": "Reference" }
+      ],
+      "children": []
+    },
+    {
+      "id": "testing-mobile",
+      "title": "الاختبار والجودة",
+      "titleEn": "Testing & Quality",
+      "description": "اكتب اختبارات الوحدات والأدوات مع Flutter Test، وتحقق من جودة التطبيق عبر الأداء والتوافق.",
+      "descriptionEn": "Write unit and widget tests with Flutter Test, and verify app quality through performance and compatibility.",
+      "icon": "test",
+      "level": "advanced",
+      "resources": [
+        { "title": "Flutter Testing", "titleEn": "Flutter Testing", "url": "https://docs.flutter.dev/testing", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": []
+    }
+  ]
+}

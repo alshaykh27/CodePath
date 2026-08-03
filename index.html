@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CodePath — منصة تفاعلية لتعلم البرمجة عبر خرائط طريق بصرية خطوة بخطوة لكل مجالات البرمجة."
+    />
+    <title>CodePath — طريقك لاحتراف البرمجة</title>
+    <script>
+      // ضبط اتجاه اللغة قبل تحميل التطبيق لتجنّب الوميض الخاطئ (FOUC)
+      (function () {
+        try {
+          var saved = localStorage.getItem("codepath_lang");
+          var lang = saved === "en" ? "en" : saved === "ar" ? "ar" : navigator.language.toLowerCase().startsWith("en") ? "en" : "ar";
+          document.documentElement.setAttribute("lang", lang);
+          document.documentElement.setAttribute("dir", lang === "en" ? "ltr" : "rtl");
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

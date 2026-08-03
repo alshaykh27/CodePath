@@ -1,0 +1,136 @@
+{
+  "id": "cloud",
+  "name": "خريطة طريق الحوسبة السحابية",
+  "nameEn": "Cloud Computing Roadmap",
+  "tagline": "من أساسيات السحابة حتى الشهادات والمعماريات",
+  "taglineEn": "From cloud basics to certifications and architectures",
+  "summary": "مسار متدرج لبناء وإدارة البنية التحتية الحديثة على منصات AWS و Azure و Google Cloud مع أساسيات معمارية الخدمات.",
+  "summaryEn": "A progressive path for building and managing modern infrastructure on AWS, Azure, and Google Cloud, with service architecture fundamentals.",
+  "nodes": [
+    {
+      "id": "cloud-fundamentals",
+      "title": "أساسيات الحوسبة السحابية",
+      "titleEn": "Cloud Computing Fundamentals",
+      "description": "افهم نماذج الخدمة IaaS و PaaS و SaaS، ومفهوم قابلية التوسع، وفوائد السحابة والاقتصاديات المرتبطة بها.",
+      "descriptionEn": "Understand the IaaS, PaaS, and SaaS service models, the concept of scalability, and the benefits and economics of the cloud.",
+      "icon": "cloud",
+      "level": "beginner",
+      "resources": [
+        { "title": "AWS Cloud Practitioner Essentials", "titleEn": "AWS Cloud Practitioner Essentials", "url": "https://aws.amazon.com/training/learn-about/cloud-practitioner/", "type": "دورة", "typeEn": "Course" },
+        { "title": "What is Cloud Computing", "titleEn": "What is Cloud Computing", "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-cloud-computing", "type": "مقال", "typeEn": "Article" }
+      ],
+      "children": ["linux-cloud", "core-services"]
+    },
+    {
+      "id": "linux-cloud",
+      "title": "Linux للبنية التحتية",
+      "titleEn": "Linux for Infrastructure",
+      "description": "أدار الخوادم الافتراضية: إدارة الحزم، المستخدمين، والصلاحيات، وتأمين الوصول عبر SSH.",
+      "descriptionEn": "Administer virtual servers: package management, users, permissions, and securing access via SSH.",
+      "icon": "terminal",
+      "level": "beginner",
+      "resources": [
+        { "title": "Linux Journey", "titleEn": "Linux Journey", "url": "https://linuxjourney.com/", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": []
+    },
+    {
+      "id": "core-services",
+      "title": "الخدمات السحابية الأساسية",
+      "titleEn": "Core Cloud Services",
+      "description": "تعرّف على الـ Compute و Storage و Networking الأساسية: EC2/S3/VPC في AWS أو نظائرها في Azure و GCP.",
+      "descriptionEn": "Explore core Compute, Storage, and Networking services: EC2/S3/VPC on AWS or their Azure and GCP equivalents.",
+      "icon": "server",
+      "level": "intermediate",
+      "resources": [
+        { "title": "AWS Getting Started", "titleEn": "AWS Getting Started", "url": "https://aws.amazon.com/getting-started/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Azure Basics", "titleEn": "Azure Basics", "url": "https://learn.microsoft.com/ar/training/browse/?products=azure", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["iac", "security-cloud"]
+    },
+    {
+      "id": "security-cloud",
+      "title": "الأمن في السحابة",
+      "titleEn": "Cloud Security",
+      "description": "طبّق مبدأ الامتياز الأقل، وأدر الـ IAM والسياسات، وشبك الخدمات بأمان عبر مجموعات الأمان.",
+      "descriptionEn": "Apply the principle of least privilege, manage IAM and policies, and network services securely via security groups.",
+      "icon": "shield",
+      "level": "intermediate",
+      "resources": [
+        { "title": "AWS IAM Docs", "titleEn": "AWS IAM Docs", "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "CIS Benchmarks", "titleEn": "CIS Benchmarks", "url": "https://www.cisecurity.org/benchmark/cloud", "type": "مرجع", "typeEn": "Reference" }
+      ],
+      "children": []
+    },
+    {
+      "id": "iac",
+      "title": "البنية التحتية ككود",
+      "titleEn": "Infrastructure as Code",
+      "description": "عرّف موارد السحابة برمجياً باستخدام Terraform أو CloudFormation، وفهم المكونات المعمارية.",
+      "descriptionEn": "Define cloud resources programmatically with Terraform or CloudFormation and understand architectural components.",
+      "icon": "layers",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Terraform AWS", "titleEn": "Terraform AWS", "url": "https://developer.hashicorp.com/terraform/tutorials/aws-get-started", "type": "دورة", "typeEn": "Course" },
+        { "title": "CloudFormation Docs", "titleEn": "CloudFormation Docs", "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["containers-cloud"]
+    },
+    {
+      "id": "containers-cloud",
+      "title": "الحاويات ومنصات الخدمة",
+      "titleEn": "Containers & Managed Platforms",
+      "description": "انشر التطبيقات في حاويات على السحابة مع ECS أو AKS أو GKE، واستخدم خدمات Lambda/Serverless.",
+      "descriptionEn": "Deploy apps in containers on the cloud with ECS, AKS, or GKE, and use Lambda/Serverless services.",
+      "icon": "docker",
+      "level": "advanced",
+      "resources": [
+        { "title": "AWS ECS Docs", "titleEn": "AWS ECS Docs", "url": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Serverless Land", "titleEn": "Serverless Land", "url": "https://serverlessland.com/", "type": "مصدر", "typeEn": "Resource" }
+      ],
+      "children": ["architecture-cloud", "cost-optimization"]
+    },
+    {
+      "id": "architecture-cloud",
+      "title": "معمارية الحلول السحابية",
+      "titleEn": "Cloud Solution Architecture",
+      "description": "صمّم حلولاً موزعة بموثوقية عالية: التوفر، التحمل، التوسع الأفقي، واستخدام الأطر المعمارية المرجعية.",
+      "descriptionEn": "Design highly reliable distributed solutions: availability, fault tolerance, horizontal scaling, and reference architecture frameworks.",
+      "icon": "architecture",
+      "level": "advanced",
+      "resources": [
+        { "title": "AWS Well-Architected", "titleEn": "AWS Well-Architected", "url": "https://aws.amazon.com/architecture/well-architected/", "type": "مرجع", "typeEn": "Reference" },
+        { "title": "Azure Architecture Center", "titleEn": "Azure Architecture Center", "url": "https://learn.microsoft.com/ar/azure/architecture/", "type": "مرجع", "typeEn": "Reference" }
+      ],
+      "children": []
+    },
+    {
+      "id": "cost-optimization",
+      "title": "تحسين التكلفة",
+      "titleEn": "Cost Optimization",
+      "description": "أدر التكاليف السحابية بذكاء: حساب المقاسات، التخزين حسب الطبقات، وإعداد تنبيهات الإنفاق.",
+      "descriptionEn": "Manage cloud costs smartly: right-sizing, tiered storage, and setting up spend alerts.",
+      "icon": "gauge",
+      "level": "advanced",
+      "resources": [
+        { "title": "AWS Cost Management", "titleEn": "AWS Cost Management", "url": "https://aws.amazon.com/aws-cost-management/", "type": "أداة", "typeEn": "Tool" },
+        { "title": "FinOps Foundation", "titleEn": "FinOps Foundation", "url": "https://www.finops.org/", "type": "مصدر", "typeEn": "Resource" }
+      ],
+      "children": []
+    },
+    {
+      "id": "cloud-certs",
+      "title": "الشهادات السحابية",
+      "titleEn": "Cloud Certifications",
+      "description": "استهدف شهادات مثل AWS Solutions Architect أو Azure Administrator لإثبات مهاراتك في سوق العمل.",
+      "descriptionEn": "Aim for certifications like AWS Solutions Architect or Azure Administrator to prove your skills in the job market.",
+      "icon": "badge",
+      "level": "advanced",
+      "resources": [
+        { "title": "AWS Certification", "titleEn": "AWS Certification", "url": "https://aws.amazon.com/certification/", "type": "شهادة", "typeEn": "Certification" },
+        { "title": "Azure Certification", "titleEn": "Azure Certification", "url": "https://learn.microsoft.com/ar/certifications/", "type": "شهادة", "typeEn": "Certification" }
+      ],
+      "children": []
+    }
+  ]
+}

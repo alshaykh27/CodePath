@@ -1,0 +1,178 @@
+{
+  "id": "frontend",
+  "name": "خريطة طريق تطوير الواجهات الأمامية",
+  "nameEn": "Frontend Development Roadmap",
+  "tagline": "من الأساسيات حتى احتراف React",
+  "taglineEn": "From fundamentals to mastering React",
+  "summary": "مسار متكامل يبدأ بفهم كيف يعمل الويب، ثم أساسيات اللغات الثلاث، ويصعد تدريجياً إلى الأطر الحديثة وأدوات الإنتاج.",
+  "summaryEn": "A complete path that starts with understanding how the web works, moves through the three core languages, and gradually climbs to modern frameworks and production tools.",
+  "nodes": [
+    {
+      "id": "fundamentals",
+      "title": "أساسيات الويب",
+      "titleEn": "Web Fundamentals",
+      "description": "ابدأ بفهم كيف يعمل الويب: المتصفح، الخادم، بروتوكول HTTP، ونظام أسماء النطاقات. هذه المعرفة تجعل كل ما تتعلمه لاحقاً أكثر وضوحاً.",
+      "descriptionEn": "Start by understanding how the web works: the browser, the server, the HTTP protocol, and the domain name system. This knowledge makes everything you learn later much clearer.",
+      "icon": "globe",
+      "level": "beginner",
+      "resources": [
+        { "title": "كيف يعمل الإنترنت (MDN)", "titleEn": "How the Internet Works (MDN)", "url": "https://developer.mozilla.org/ar/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work", "type": "مصدر تعليمي", "typeEn": "Learning resource" },
+        { "title": "سلسلة How Browsers Work", "titleEn": "How Browsers Work Series", "url": "https://web.dev/articles/howbrowserswork", "type": "مقال", "typeEn": "Article" }
+      ],
+      "children": ["html", "css", "javascript"]
+    },
+    {
+      "id": "html",
+      "title": "HTML5",
+      "titleEn": "HTML5",
+      "description": "الهيكل الأساسي لأي صفحة ويب. تعلم الوسوم الدلالية، النماذج، الوصولية (Accessibility)، وتحسين محركات البحث الأساسي.",
+      "descriptionEn": "The basic structure of any web page. Learn semantic tags, forms, accessibility, and basic SEO.",
+      "icon": "file-code",
+      "level": "beginner",
+      "resources": [
+        { "title": "دروس HTML الشاملة (MDN)", "titleEn": "Complete HTML Tutorials (MDN)", "url": "https://developer.mozilla.org/ar/docs/Learn_web_development/Core/Structuring_content", "type": "مصدر تعليمي", "typeEn": "Learning resource" },
+        { "title": "w3schools HTML", "titleEn": "w3schools HTML", "url": "https://www.w3schools.com/html/", "type": "مرجع", "typeEn": "Reference" }
+      ],
+      "children": []
+    },
+    {
+      "id": "css",
+      "title": "CSS3 والتصميم",
+      "titleEn": "CSS3 & Styling",
+      "description": "تنسيق وتلوين وتخطيط الصفحات. ركز على Flexbox و Grid والـ Media Queries ثم انتقل للـ Animations و Sass أو Tailwind.",
+      "descriptionEn": "Style, color, and lay out pages. Focus on Flexbox, Grid, and Media Queries, then move on to Animations and Sass or Tailwind.",
+      "icon": "css",
+      "level": "beginner",
+      "resources": [
+        { "title": "رحلة تعلم CSS (MDN)", "titleEn": "CSS Learning Journey (MDN)", "url": "https://developer.mozilla.org/ar/docs/Learn_web_development/Core/Styling_basics", "type": "مصدر تعليمي", "typeEn": "Learning resource" },
+        { "title": "CSS Tricks", "titleEn": "CSS Tricks", "url": "https://css-tricks.com/", "type": "مدونة", "typeEn": "Blog" },
+        { "title": "Flexbox Froggy (لعبة)", "titleEn": "Flexbox Froggy (Game)", "url": "https://flexboxfroggy.com/ar", "type": "تدريب", "typeEn": "Practice" }
+      ],
+      "children": []
+    },
+    {
+      "id": "javascript",
+      "title": "أساسيات JavaScript",
+      "titleEn": "JavaScript Fundamentals",
+      "description": "لغة البرمجة الوحيدة التي يفهمها المتصفح. تعلم المتغيرات، الدوال، الكائنات، المصفوفات، والمبادئ البرمجية الأساسية.",
+      "descriptionEn": "The only programming language browsers understand. Learn variables, functions, objects, arrays, and core programming principles.",
+      "icon": "javascript",
+      "level": "beginner",
+      "resources": [
+        { "title": "JavaScript من الصفر (MDN)", "titleEn": "JavaScript from Scratch (MDN)", "url": "https://developer.mozilla.org/ar/docs/Learn_web_development/Core/Scripting", "type": "مصدر تعليمي", "typeEn": "Learning resource" },
+        { "title": "JavaScript.info بالعربية", "titleEn": "JavaScript.info", "url": "https://javascript.info/", "type": "مرجع", "typeEn": "Reference" }
+      ],
+      "children": ["js-dom", "js-async"]
+    },
+    {
+      "id": "js-dom",
+      "title": "التعامل مع DOM والأحداث",
+      "titleEn": "DOM & Events",
+      "description": "تعلّم كيف تتحكم في عناصر الصفحة برمجياً: اختيار العناصر، تعديلها، الاستماع للأحداث، وإنشاء تجارب تفاعلية.",
+      "descriptionEn": "Learn to control page elements programmatically: selecting elements, modifying them, listening to events, and building interactive experiences.",
+      "icon": "file-code",
+      "level": "intermediate",
+      "resources": [
+        { "title": "معالجة DOM (MDN)", "titleEn": "DOM Manipulation (MDN)", "url": "https://developer.mozilla.org/ar/docs/Web/API/Document_Object_Model", "type": "مصدر تعليمي", "typeEn": "Learning resource" }
+      ],
+      "children": []
+    },
+    {
+      "id": "js-async",
+      "title": "JavaScript المتقدم والبرمجة غير المتزامنة",
+      "titleEn": "Advanced JavaScript & Async",
+      "description": "الـ Promises و async/await وتجلب البيانات من الـ APIs، مع فهم النطاقات، الإغلاقات، والتخزين المحلي.",
+      "descriptionEn": "Promises, async/await, and fetching data from APIs, along with an understanding of scopes, closures, and local storage.",
+      "icon": "code",
+      "level": "intermediate",
+      "resources": [
+        { "title": "البرمجة غير المتزامنة (MDN)", "titleEn": "Async Programming (MDN)", "url": "https://developer.mozilla.org/ar/docs/Learn_web_development/Extensions/Async_JS", "type": "مصدر تعليمي", "typeEn": "Learning resource" }
+      ],
+      "children": ["react", "version-control"]
+    },
+    {
+      "id": "version-control",
+      "title": "Git و GitHub",
+      "titleEn": "Git & GitHub",
+      "description": "أداة لا غنى عنها. تعلم تتبع التغييرات، إنشاء الفروع، دمجها، والعمل على المشاريع المفتوحة عبر GitHub.",
+      "descriptionEn": "An indispensable tool. Learn tracking changes, creating and merging branches, and collaborating on open-source projects via GitHub.",
+      "icon": "git-branch",
+      "level": "beginner",
+      "resources": [
+        { "title": "البداية مع Git (GitHub)", "titleEn": "Getting Started with Git (GitHub)", "url": "https://docs.github.com/ar/get-started", "type": "مصدر تعليمي", "typeEn": "Learning resource" },
+        { "title": "Git Guide", "titleEn": "Git Guide", "url": "https://guides.github.com/", "type": "مرجع", "typeEn": "Reference" }
+      ],
+      "children": []
+    },
+    {
+      "id": "react",
+      "title": "React.js",
+      "titleEn": "React.js",
+      "description": "الإطار الأشهر لبناء واجهات المستخدم. تعلم المكونات، الـ Hooks، إدارة الحالة، و Routing مع بناء مشاريع عملية.",
+      "descriptionEn": "The most popular framework for building user interfaces. Learn components, Hooks, state management, and routing while building real projects.",
+      "icon": "react",
+      "level": "intermediate",
+      "resources": [
+        { "title": "توثيق React الرسمي", "titleEn": "Official React Docs", "url": "https://react.dev/", "type": "مصدر تعليمي", "typeEn": "Learning resource" },
+        { "title": "React Tutorial", "titleEn": "React Tutorial", "url": "https://react.dev/learn", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["build-tools", "testing"]
+    },
+    {
+      "id": "testing",
+      "title": "اختبار الواجهات (Testing)",
+      "titleEn": "Frontend Testing",
+      "description": "اكتب اختبارات لوحدات المكونات والأداء باستخدام Jest أو Vitest مع Testing Library لضمان جودة الكود.",
+      "descriptionEn": "Write unit and component tests with Jest or Vitest plus Testing Library to ensure code quality.",
+      "icon": "test",
+      "level": "advanced",
+      "resources": [
+        { "title": "Testing Library", "titleEn": "Testing Library", "url": "https://testing-library.com/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Vitest", "titleEn": "Vitest", "url": "https://vitest.dev/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": []
+    },
+    {
+      "id": "build-tools",
+      "title": "أدوات البناء (Build Tools)",
+      "titleEn": "Build Tools",
+      "description": "افهم كيف تعمل الـ Bundlers مثل Vite و Webpack، وتعلّم TypeScript لإضافة الأمان النوعي لمشاريعك.",
+      "descriptionEn": "Understand how bundlers like Vite and Webpack work, and learn TypeScript to add type safety to your projects.",
+      "icon": "package",
+      "level": "advanced",
+      "resources": [
+        { "title": "توثيق Vite", "titleEn": "Vite Docs", "url": "https://vite.dev/guide/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "TypeScript Handbook", "titleEn": "TypeScript Handbook", "url": "https://www.typescriptlang.org/docs/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["deployment"]
+    },
+    {
+      "id": "deployment",
+      "title": "النشر والاستضافة",
+      "titleEn": "Deployment & Hosting",
+      "description": "انشر مشاريعك على الإنترنت عبر Netlify أو Vercel، واربطها بـ Custom Domain، وفهم أساسيات CI/CD البسيطة.",
+      "descriptionEn": "Deploy your projects online via Netlify or Vercel, connect a custom domain, and understand the basics of simple CI/CD.",
+      "icon": "rocket",
+      "level": "advanced",
+      "resources": [
+        { "title": "Vercel Docs", "titleEn": "Vercel Docs", "url": "https://vercel.com/docs", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Netlify Docs", "titleEn": "Netlify Docs", "url": "https://docs.netlify.com/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["performance"]
+    },
+    {
+      "id": "performance",
+      "title": "الأداء والوصولية",
+      "titleEn": "Performance & Accessibility",
+      "description": "حسّن سرعة موقعك مع الـ Lazy Loading و Core Web Vitals، وتأكد من وصولية تجربتك للجميع عبر ARIA.",
+      "descriptionEn": "Improve your site's speed with lazy loading and Core Web Vitals, and make your experience accessible to everyone with ARIA.",
+      "icon": "gauge",
+      "level": "advanced",
+      "resources": [
+        { "title": "Core Web Vitals", "titleEn": "Core Web Vitals", "url": "https://web.dev/learn-web-vitals", "type": "مقال", "typeEn": "Article" },
+        { "title": "Web Accessibility (W3C)", "titleEn": "Web Accessibility (W3C)", "url": "https://www.w3.org/WAI/fundamentals/", "type": "مصدر تعليمي", "typeEn": "Learning resource" }
+      ],
+      "children": []
+    }
+  ]
+}

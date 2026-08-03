@@ -1,0 +1,133 @@
+{
+  "id": "data-science",
+  "name": "خريطة طريق علوم البيانات",
+  "nameEn": "Data Science Roadmap",
+  "tagline": "من البيانات الخام إلى القرارات الذكية",
+  "taglineEn": "From raw data to smart decisions",
+  "summary": "مسار تطبيقي يتعلم فيه الطالب جمع البيانات وتنظيفها وتحليلها وتصورها وبناء نماذج استشرافية مبنية على أدلة.",
+  "summaryEn": "A hands-on path where learners collect, clean, analyze, and visualize data and build evidence-based predictive models.",
+  "nodes": [
+    {
+      "id": "ds-fundamentals",
+      "title": "مقدمة في علوم البيانات",
+      "titleEn": "Introduction to Data Science",
+      "description": "افهم دورة حياة مشروع البيانات: الصياغة، الجمع، التنظيف، النمذجة، والتواصل بالنتائج.",
+      "descriptionEn": "Understand the data project lifecycle: framing, collection, cleaning, modeling, and communicating results.",
+      "icon": "database",
+      "level": "beginner",
+      "resources": [
+        { "title": "Data Science Overview", "titleEn": "Data Science Overview", "url": "https://www.coursera.org/specializations/jhu-data-science", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["python-ds", "sql"]
+    },
+    {
+      "id": "python-ds",
+      "title": "Python لعلوم البيانات",
+      "titleEn": "Python for Data Science",
+      "description": "أتقن Python بتركيز على المكتبات: Jupyter Notebooks، التعامل مع السلاسل والأرقام والمكتبات القياسية.",
+      "descriptionEn": "Master Python with a focus on libraries: Jupyter Notebooks, working with strings, numbers, and the standard library.",
+      "icon": "python",
+      "level": "beginner",
+      "resources": [
+        { "title": "Python Data Science Handbook", "titleEn": "Python Data Science Handbook", "url": "https://jakevdp.github.io/PythonDataScienceHandbook/", "type": "كتاب", "typeEn": "Book" }
+      ],
+      "children": ["numpy-pandas"]
+    },
+    {
+      "id": "sql",
+      "title": "SQL لجلب البيانات",
+      "titleEn": "SQL for Data Retrieval",
+      "description": "استرجع البيانات من قواعد البيانات العلائقية: الجداول، الاستعلامات، الانضمام، والتجميع.",
+      "descriptionEn": "Retrieve data from relational databases: tables, queries, joins, and aggregation.",
+      "icon": "database",
+      "level": "beginner",
+      "resources": [
+        { "title": "SQLBolt — دروس تفاعلية", "titleEn": "SQLBolt — Interactive Lessons", "url": "https://sqlbolt.com/", "type": "تدريب", "typeEn": "Practice" },
+        { "title": "W3Schools SQL", "titleEn": "W3Schools SQL", "url": "https://www.w3schools.com/sql/", "type": "مرجع", "typeEn": "Reference" }
+      ],
+      "children": []
+    },
+    {
+      "id": "numpy-pandas",
+      "title": "معالجة البيانات بـ NumPy و Pandas",
+      "titleEn": "Data Manipulation with NumPy & Pandas",
+      "description": "تحميل وتنظيف وتحويل البيانات: إدارة القيم المفقودة، التصفية، والدمج لبناء بيانات جاهزة للتحليل.",
+      "descriptionEn": "Load, clean, and transform data: handling missing values, filtering, and merging to build analysis-ready datasets.",
+      "icon": "chart",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Pandas Docs", "titleEn": "Pandas Docs", "url": "https://pandas.pydata.org/docs/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "NumPy Quickstart", "titleEn": "NumPy Quickstart", "url": "https://numpy.org/doc/stable/user/quickstart.html", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["viz", "statistics"]
+    },
+    {
+      "id": "viz",
+      "title": "تصوير البيانات (Data Visualization)",
+      "titleEn": "Data Visualization",
+      "description": "حول البيانات إلى رؤى بصرية مع Matplotlib و Seaborn و Plotly، وطبق مبادئ التصوير الفعال.",
+      "descriptionEn": "Turn data into visual insights with Matplotlib, Seaborn, and Plotly, and apply effective visualization principles.",
+      "icon": "chart",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Matplotlib Docs", "titleEn": "Matplotlib Docs", "url": "https://matplotlib.org/stable/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Seaborn Docs", "titleEn": "Seaborn Docs", "url": "https://seaborn.pydata.org/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": []
+    },
+    {
+      "id": "statistics",
+      "title": "الإحصاء والاستدلال",
+      "titleEn": "Statistics & Inference",
+      "description": "توزيعات الاحتمالات، الاختبارات الإحصائية، فترات الثقة، واختبار الفرضيات لاتخاذ قرارات مدعومة بالبيانات.",
+      "descriptionEn": "Probability distributions, statistical tests, confidence intervals, and hypothesis testing for data-driven decisions.",
+      "icon": "brain",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Statistics (Khan Academy)", "titleEn": "Statistics (Khan Academy)", "url": "https://www.khanacademy.org/math/statistics-probability", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["ml-ds"]
+    },
+    {
+      "id": "ml-ds",
+      "title": "أساسيات التعلم الآلي التطبيقي",
+      "titleEn": "Applied ML Fundamentals",
+      "description": "طبق خوارزميات الانحدار والتصنيف والتجميع بـ Scikit-learn، مع تقييم النماذج وتحسينها.",
+      "descriptionEn": "Apply regression, classification, and clustering algorithms with Scikit-learn, plus model evaluation and tuning.",
+      "icon": "cpu",
+      "level": "advanced",
+      "resources": [
+        { "title": "Scikit-learn Docs", "titleEn": "Scikit-learn Docs", "url": "https://scikit-learn.org/stable/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Kaggle Learn", "titleEn": "Kaggle Learn", "url": "https://www.kaggle.com/learn", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["feature-engineering"]
+    },
+    {
+      "id": "feature-engineering",
+      "title": "هندسة الميزات والنماذج",
+      "titleEn": "Feature Engineering & Modeling",
+      "description": "عالج البيانات الفئوية والرقمية، وحلّل العلاقات، ونفّذ التنبؤ السلاسل الزمنية والتجمع.",
+      "descriptionEn": "Handle categorical and numeric data, analyze relationships, and implement time-series forecasting and clustering.",
+      "icon": "workflow",
+      "level": "advanced",
+      "resources": [
+        { "title": "Kaggle Courses", "titleEn": "Kaggle Courses", "url": "https://www.kaggle.com/learn/courses", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["ds-capstone"]
+    },
+    {
+      "id": "ds-capstone",
+      "title": "مشروع تطبيقي متكامل",
+      "titleEn": "Capstone Project",
+      "description": "طبّق كل ما تعلمته في مشروع حقيقي: من جمع البيانات حتى عرض النتائج بطريقة مقنعة لعمل أصحاب القرار.",
+      "descriptionEn": "Apply everything you learned in a real project: from data collection to presenting results convincingly to decision makers.",
+      "icon": "rocket",
+      "level": "advanced",
+      "resources": [
+        { "title": "Kaggle Datasets", "titleEn": "Kaggle Datasets", "url": "https://www.kaggle.com/datasets", "type": "بيانات", "typeEn": "Data" },
+        { "title": "Kaggle Competitions", "titleEn": "Kaggle Competitions", "url": "https://www.kaggle.com/competitions", "type": "مسابقات", "typeEn": "Competitions" }
+      ],
+      "children": []
+    }
+  ]
+}

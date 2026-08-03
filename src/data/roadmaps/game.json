@@ -1,0 +1,132 @@
+{
+  "id": "game",
+  "name": "خريطة طريق تطوير الألعاب",
+  "nameEn": "Game Development Roadmap",
+  "tagline": "من المنطق البرمجي حتى أول لعبة منشورة",
+  "taglineEn": "From programming logic to your first published game",
+  "summary": "مسار إبداعي يجمع بين البرمجة والتصميم لصنع ألعاب ثنائية وثلاثية الأبعاد بمحركات جاهزة ومنطق ألعاب سليم.",
+  "summaryEn": "A creative path combining programming and design to build 2D and 3D games with ready engines and solid game logic.",
+  "nodes": [
+    {
+      "id": "game-thinking",
+      "title": "التفكير البرمجي للألعاب",
+      "titleEn": "Programming Thinking for Games",
+      "description": "افهم حلقة اللعبة Game Loop، المدخلات، الفيزياء الأساسية، وكيف تتحرك الأشياء على الشاشة.",
+      "descriptionEn": "Understand the game loop, input handling, basic physics, and how things move on screen.",
+      "icon": "cpu",
+      "level": "beginner",
+      "resources": [
+        { "title": "Game Development Basics", "titleEn": "Game Development Basics", "url": "https://gamedev.stackexchange.com/", "type": "مصدر", "typeEn": "Resource" }
+      ],
+      "children": ["csharp", "godot"]
+    },
+    {
+      "id": "csharp",
+      "title": "لغة C#",
+      "titleEn": "C# Language",
+      "description": "اللغة الأساسية في Unity. تعلم البرمجة الكائنية، الأنواع، والتحكم بالتدفق لبناء منطق الألعاب.",
+      "descriptionEn": "The core language of Unity. Learn OOP, types, and flow control to build game logic.",
+      "icon": "code",
+      "level": "beginner",
+      "resources": [
+        { "title": "C# for Beginners", "titleEn": "C# for Beginners", "url": "https://learn.microsoft.com/ar/csharp/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Unity Learn C#", "titleEn": "Unity Learn C#", "url": "https://learn.unity.com/", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["unity"]
+    },
+    {
+      "id": "godot",
+      "title": "محرك Godot (مسار بديل)",
+      "titleEn": "Godot Engine (Alternative Path)",
+      "description": "محرك مفتوح المصدر رائع للمبتدئين: النظام العقدي، لغة GDScript، والـ 2D/3D المتكامل.",
+      "descriptionEn": "A great open-source engine for beginners: the node system, GDScript, and integrated 2D/3D.",
+      "icon": "gamepad",
+      "level": "beginner",
+      "resources": [
+        { "title": "Godot Docs", "titleEn": "Godot Docs", "url": "https://docs.godotengine.org/en/stable/", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Brackeys Godot", "titleEn": "Brackeys Godot", "url": "https://www.youtube.com/@Brackeys", "type": "فيديو", "typeEn": "Video" }
+      ],
+      "children": ["game-design"]
+    },
+    {
+      "id": "unity",
+      "title": "محرك Unity",
+      "titleEn": "Unity Engine",
+      "description": "أتقن بيئة Unity: المشاهد، الكائنات، المكونات، والـ Physics لتطوير ألعابك الخاصة.",
+      "descriptionEn": "Master the Unity environment: scenes, objects, components, and physics to develop your own games.",
+      "icon": "cube",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Unity Learn", "titleEn": "Unity Learn", "url": "https://learn.unity.com/", "type": "دورة", "typeEn": "Course" },
+        { "title": "Unity Manual", "titleEn": "Unity Manual", "url": "https://docs.unity3d.com/Manual/", "type": "توثيق", "typeEn": "Docs" }
+      ],
+      "children": ["2d-mechanics", "3d-mechanics"]
+    },
+    {
+      "id": "2d-mechanics",
+      "title": "ميكانيكيات ألعاب ثنائية الأبعاد",
+      "titleEn": "2D Game Mechanics",
+      "description": "ابنِ منصات، عدائين، وألعاب ألغاز: إدارة الحالة، الاصطدامات، والحركة القابلة للتحكم.",
+      "descriptionEn": "Build platformers, runners, and puzzle games: state management, collisions, and controllable movement.",
+      "icon": "gamepad",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Unity 2D Tutorials", "titleEn": "Unity 2D Tutorials", "url": "https://learn.unity.com/tutorial/2d-game-kit", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["game-design"]
+    },
+    {
+      "id": "3d-mechanics",
+      "title": "ميكانيكيات ألعاب ثلاثية الأبعاد",
+      "titleEn": "3D Game Mechanics",
+      "description": "الإضاءة، الكاميرا، النماذج، الـ Animations، والـ Physics الخاصة بالمساحات ثلاثية الأبعاد.",
+      "descriptionEn": "Lighting, camera, models, animations, and physics for three-dimensional spaces.",
+      "icon": "box",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Unity 3D Tutorials", "titleEn": "Unity 3D Tutorials", "url": "https://learn.unity.com/", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["game-design"]
+    },
+    {
+      "id": "game-design",
+      "title": "تصميم الألعاب",
+      "titleEn": "Game Design",
+      "description": "صمّم المراحل والتوازن وتجربة اللاعب: دوّن تصميم اللعبة GDD ونفّذه بدقة.",
+      "descriptionEn": "Design levels, balance, and player experience: document the game design (GDD) and execute it precisely.",
+      "icon": "sparkles",
+      "level": "advanced",
+      "resources": [
+        { "title": "Game Design Concepts", "titleEn": "Game Design Concepts", "url": "https://gamefaqs.gamespot.com/", "type": "مصدر", "typeEn": "Resource" }
+      ],
+      "children": ["audio-art", "testing-game"]
+    },
+    {
+      "id": "audio-art",
+      "title": "المؤثرات والموارد الفنية",
+      "titleEn": "Effects & Art Assets",
+      "description": "تعلم التعامل مع الأصول الفنية: Sprite Sheets، الصوت، ودمج أصول جاهزة ضمن لعبتك.",
+      "descriptionEn": "Learn to work with art assets: sprite sheets, audio, and integrating ready-made assets into your game.",
+      "icon": "music",
+      "level": "advanced",
+      "resources": [
+        { "title": "itch.io Assets", "titleEn": "itch.io Assets", "url": "https://itch.io/game-assets/free", "type": "موارد", "typeEn": "Assets" },
+        { "title": "Kenney Assets", "titleEn": "Kenney Assets", "url": "https://kenney.nl/", "type": "موارد", "typeEn": "Assets" }
+      ],
+      "children": []
+    },
+    {
+      "id": "testing-game",
+      "title": "الاختبار والنشر",
+      "titleEn": "Testing & Publishing",
+      "description": "اختبر لعبتك على أجهزة مختلفة، وتحسين الأداء، ثم انشرها على itch.io أو متجر التطبيقات.",
+      "descriptionEn": "Test your game on different devices, optimize performance, then publish on itch.io or an app store.",
+      "icon": "rocket",
+      "level": "advanced",
+      "resources": [
+        { "title": "itch.io", "titleEn": "itch.io", "url": "https://itch.io/", "type": "منصة", "typeEn": "Platform" }
+      ],
+      "children": []
+    }
+  ]
+}

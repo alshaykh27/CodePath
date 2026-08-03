@@ -1,0 +1,134 @@
+{
+  "id": "cybersecurity",
+  "name": "خريطة طريق الأمن السيبراني",
+  "nameEn": "Cybersecurity Roadmap",
+  "tagline": "من أساسيات الشبكات حتى اختبار الاختراق",
+  "taglineEn": "From networking basics to penetration testing",
+  "summary": "مسار مكثف يغطي الشبكات، نظم التشغيل، أساسيات الاختراق الأخلاقي، وتحليل الثغرات في بيئات آمنة وقانونية.",
+  "summaryEn": "An intensive path covering networks, operating systems, ethical hacking fundamentals, and vulnerability analysis in safe, legal environments.",
+  "nodes": [
+    {
+      "id": "cyber-basics",
+      "title": "أساسيات الأمن السيبراني",
+      "titleEn": "Cybersecurity Basics",
+      "description": "افهم التهديدات والهجمات ونموذج CIA، وأهم المصطلحات ومجالات الأمن السيبراني المختلفة.",
+      "descriptionEn": "Understand threats, attacks, and the CIA model, plus key terminology and the different cybersecurity domains.",
+      "icon": "shield",
+      "level": "beginner",
+      "resources": [
+        { "title": "TryHackMe Intro", "titleEn": "TryHackMe Intro", "url": "https://tryhackme.com/", "type": "تدريب", "typeEn": "Practice" },
+        { "title": "Cybrary", "titleEn": "Cybrary", "url": "https://www.cybrary.it/", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": ["networks-sec", "linux-sec"]
+    },
+    {
+      "id": "networks-sec",
+      "title": "أمن الشبكات",
+      "titleEn": "Network Security",
+      "description": "فهم البروتوكولات والـ OSI، الجدران النارية، الـ VPN، والهجمات على الطبقات المختلفة وكيفية التصدي لها.",
+      "descriptionEn": "Understand protocols and the OSI model, firewalls, VPNs, and attacks on different layers and how to defend against them.",
+      "icon": "network",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Network Security (Cisco)", "titleEn": "Network Security (Cisco)", "url": "https://www.netacad.com/courses/cybersecurity", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": []
+    },
+    {
+      "id": "linux-sec",
+      "title": "أمن أنظمة Linux",
+      "titleEn": "Linux Security",
+      "description": "أدار الأنظمة بأمان: الصلاحيات، تصلب النظام، السجلات، وأدوات تحليل النظام.",
+      "descriptionEn": "Administer systems securely: permissions, system hardening, logs, and system analysis tools.",
+      "icon": "terminal",
+      "level": "beginner",
+      "resources": [
+        { "title": "OverTheWire Bandit", "titleEn": "OverTheWire Bandit", "url": "https://overthewire.org/wargames/bandit/", "type": "تدريب", "typeEn": "Practice" }
+      ],
+      "children": ["scripting-sec"]
+    },
+    {
+      "id": "scripting-sec",
+      "title": "البرمجة لأغراض أمنية",
+      "titleEn": "Scripting for Security",
+      "description": "تعلم Python و Bash لأتمتة المهام الأمنية، وكتابة أدوات فحص وتحليل بسيطة.",
+      "descriptionEn": "Learn Python and Bash to automate security tasks and write simple scanning and analysis tools.",
+      "icon": "code",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Python for Security", "titleEn": "Python for Security", "url": "https://docs.python.org/3/howto/", "type": "مصدر", "typeEn": "Resource" }
+      ],
+      "children": ["web-sec"]
+    },
+    {
+      "id": "web-sec",
+      "title": "أمن تطبيقات الويب",
+      "titleEn": "Web Application Security",
+      "description": "ادرس هجمات OWASP Top 10: SQL Injection، XSS، CSRF وغيرها، وكيفية منعها في التطبيقات.",
+      "descriptionEn": "Study OWASP Top 10 attacks: SQL Injection, XSS, CSRF, and more, and how to prevent them in applications.",
+      "icon": "globe",
+      "level": "intermediate",
+      "resources": [
+        { "title": "PortSwigger Web Security Academy", "titleEn": "PortSwigger Web Security Academy", "url": "https://portswigger.net/web-security", "type": "تدريب", "typeEn": "Practice" },
+        { "title": "OWASP Top 10", "titleEn": "OWASP Top 10", "url": "https://owasp.org/www-project-top-ten/", "type": "مرجع", "typeEn": "Reference" }
+      ],
+      "children": ["crypto", "recon"]
+    },
+    {
+      "id": "crypto",
+      "title": "التشفير الأساسي",
+      "titleEn": "Cryptography Basics",
+      "description": "افهم التشفير المتناظر وغير المتناظر، والتوقيع الرقمي، والشهادات، وبروتوكولات TLS/SSL.",
+      "descriptionEn": "Understand symmetric and asymmetric encryption, digital signatures, certificates, and TLS/SSL protocols.",
+      "icon": "key",
+      "level": "advanced",
+      "resources": [
+        { "title": "Cryptography Course", "titleEn": "Cryptography Course", "url": "https://www.coursera.org/learn/crypto", "type": "دورة", "typeEn": "Course" }
+      ],
+      "children": []
+    },
+    {
+      "id": "recon",
+      "title": "الاستطلاع وجمع المعلومات",
+      "titleEn": "Reconnaissance & Information Gathering",
+      "description": "اجمع معلومات الهدف بطرق سلبية وإيجابية باستخدام Nmap و OSINT وأدوات التعداد.",
+      "descriptionEn": "Gather target information passively and actively using Nmap, OSINT, and enumeration tools.",
+      "icon": "search",
+      "level": "intermediate",
+      "resources": [
+        { "title": "Nmap Docs", "titleEn": "Nmap Docs", "url": "https://nmap.org/docs.html", "type": "توثيق", "typeEn": "Docs" },
+        { "title": "Kali Tools", "titleEn": "Kali Tools", "url": "https://www.kali.org/tools/", "type": "مرجع", "typeEn": "Reference" }
+      ],
+      "children": ["pentest"]
+    },
+    {
+      "id": "pentest",
+      "title": "اختبار الاختراق الأخلاقي",
+      "titleEn": "Ethical Penetration Testing",
+      "description": "طبّق منهجية اختبار الاختراق في بيئات قانونية: Metasploit، استغلال الثغرات، ورفع الصلاحيات.",
+      "descriptionEn": "Apply a pentest methodology in legal environments: Metasploit, vulnerability exploitation, and privilege escalation.",
+      "icon": "shield",
+      "level": "advanced",
+      "resources": [
+        { "title": "TryHackMe — Penetration Testing", "titleEn": "TryHackMe — Penetration Testing", "url": "https://tryhackme.com/path/outline/pentesting", "type": "تدريب", "typeEn": "Practice" },
+        { "title": "Hack The Box", "titleEn": "Hack The Box", "url": "https://www.hackthebox.com/", "type": "تدريب", "typeEn": "Practice" },
+        { "title": "Burp Suite", "titleEn": "Burp Suite", "url": "https://portswigger.net/burp", "type": "أداة", "typeEn": "Tool" }
+      ],
+      "children": ["certs"]
+    },
+    {
+      "id": "certs",
+      "title": "الشهادات الأمنية",
+      "titleEn": "Security Certifications",
+      "description": "استهدف شهادات معترف بها مثل Security+ و CEH و OSCP لتعزيز مسيرتك المهنية.",
+      "descriptionEn": "Aim for recognized certifications like Security+, CEH, and OSCP to boost your career.",
+      "icon": "badge",
+      "level": "advanced",
+      "resources": [
+        { "title": "CompTIA Security+", "titleEn": "CompTIA Security+", "url": "https://www.comptia.org/certifications/security", "type": "شهادة", "typeEn": "Certification" },
+        { "title": "OSCP", "titleEn": "OSCP", "url": "https://www.offsec.com/courses/pen-200/", "type": "شهادة", "typeEn": "Certification" }
+      ],
+      "children": []
+    }
+  ]
+}
